@@ -27,7 +27,7 @@ Below is an example of what the JSON file should look like for adding a new poti
 
 This JSON defines a new recipe for a healing potion from an acacia boat and a potion of harming
 
-The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item
+The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item as ingredient
 
 Below is an example of what the JSON file should look like for removing a potion mix:
 
@@ -72,7 +72,7 @@ This JSON checks for the items and potions defined in the recipe list and if it 
 
 This is essentially a remove and add operation added together.
 
-The item `item` key in the recipe can also be changed with `tag` to allow for tags to be used instead of a single item
+The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item as ingredient
 
 </details>
 
@@ -145,7 +145,7 @@ This JSON checks for the items defined in the list and if it finds them it will 
 
 This is essentially a remove and add operation added together.
 
-The item `item` key in the recipe can also be changed with `tag` to allow for tags to be used instead of a single item
+The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item as ingredient
 
 This one looks for a potion item, gunpowder and splash potion result and replaces it with a recipe that uses a diamond and acacia boat to give a splash potion
 
