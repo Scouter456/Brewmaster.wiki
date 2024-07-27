@@ -1,9 +1,12 @@
-Welcome to the Brewmaster wiki!
 # 
 
 ### Brewmaster
 
 Brewmaster is a Minecraft mod that allows you to define, add, remove, or replace potion recipes, container mixes, or containers using a datapack.
+
+The datapack entries need to be added to data/<id>/brewmaster/potion_recipe/
+
+The mod also adds a command to generate recipe files for all the current potions in the game, which can then be used to to change them
 
 <details>
 <summary>Potion Recipes</summary>
@@ -86,11 +89,11 @@ Below is an example of what the JSON file should look like for adding a new cont
 ```
 {
   "value": {
-    "input_potion": "minecraft:diamond",
+    "input_item": "minecraft:diamond",
     "ingredient": {
       "item": "minecraft:acacia_boat"
     },
-    "output_potion": "minecraft:emerald",
+    "output_item": "minecraft:emerald",
     "type": "brewmaster:add_container_mix"
   }
 }
@@ -98,7 +101,7 @@ Below is an example of what the JSON file should look like for adding a new cont
 
 This JSON defines a new recipe for an emerald from an acacia boat and a diamond
 
-The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item
+The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item as ingredient
 
 Below is an example of what the JSON file should look like for removing a container mix:
 
@@ -130,11 +133,11 @@ Below is an example of what the JSON file should look like for replacing a conta
       "output_item": "minecraft:splash_potion"
     },
     "new_recipe": {
-      "input_potion": "minecraft:diamond",
+      "input_item": "minecraft:diamond",
       "ingredient": {
         "item": "minecraft:acacia_boat"
       },
-      "output_potion": "minecraft:splash_potion"
+      "output_item": "minecraft:splash_potion"
     },
     "type": "brewmaster:replace_container_mix"
   }
