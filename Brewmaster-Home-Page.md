@@ -4,9 +4,9 @@
 
 Brewmaster is a Minecraft mod that allows you to define, add, remove, or replace potion recipes, container mixes, or containers using a datapack.
 
-The datapack entries need to be added to `data/<id>/brewmaster/potion_recipe/`
+The datapack entries need to be added to data/<id>/brewmaster/potion_recipe/
 
-The mod also adds a command to generate recipe files for all the current potions in the game, which can then be used to to change them they can be found under `/brews`
+The mod also adds a command to generate recipe files for all the current potions in the game, which can then be used to to change them
 
 <details>
 <summary>Potion Recipes</summary>
@@ -76,6 +76,26 @@ This JSON checks for the items and potions defined in the recipe list and if it 
 This is essentially a remove and add operation added together.
 
 The item `item` key can also be changed with `tag` to allow for tags to be used instead of a single item as ingredient
+
+Below is an example of what the JSON file should look like for adding a potion start mix:
+
+```
+{
+  "value": {
+    "ingredient": {
+      "item": "minecraft:ice"
+    },
+    "output_potion": "minecraft:slowness",
+    "type": "brewmaster:add_potion_start_mix"
+  }
+}
+```
+
+This JSON adds a base mix with a potion of water and awkward.
+
+water -> mundane.
+
+awkward -> result.
 
 </details>
 
